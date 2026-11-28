@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Mountain Wind Ltd</title>
+<meta name="description" content="New Mountain Wind Ltd – a privately held company with interests in land, property and long-term investment.">
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500&family=IBM+Plex+Sans:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, private, serious – says who we are and nothing more.
+   IDEA: the mark alone on a white page, wind running out to the edge.
+   COLOUR and TYPE: white ground, cool steel, one light-sky accent; IBM Plex Sans Condensed + IBM Plex Sans.
+   LAYOUT: one centred block, one statutory line at the foot. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161a20);--steel:light-dark(#4b5563,#c9d1db);--mute:light-dark(#6b7280,#9aa4b2);--sky:#4aa8e8;--rule:light-dark(#d9dee5,#2c333c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--steel);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;display:grid;grid-template-rows:1fr auto;overflow-x:clip}
+main{display:grid;place-items:center;padding:48px max(6vw,20px)}
+.block{width:min(100%,520px);text-align:left}
+.mark{display:block;width:min(100%,360px);height:auto;overflow:visible;margin:0 0 28px}
+.wind{stroke:var(--sky)}
+@media (prefers-reduced-motion:no-preference){.wind{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:blow 1.6s cubic-bezier(.2,.7,.2,1) .25s forwards}@keyframes blow{to{stroke-dashoffset:0}}}
+h1{font-family:"IBM Plex Sans Condensed","Arial Narrow",sans-serif;font-weight:500;font-size:clamp(34px,6vw,48px);line-height:.98;margin:0 0 18px;color:var(--steel)}
+h1 span{display:block}h1 small{font-weight:400;font-size:.5em;color:var(--sky);letter-spacing:.03em}
+p{margin:0;color:var(--mute);font-size:17px;max-width:30em;padding-top:16px;border-top:1px solid var(--rule)}
+footer{font-family:"IBM Plex Sans Condensed",sans-serif;font-size:12px;color:var(--mute);text-align:center;padding:20px max(6vw,20px) 24px}
+</style>
+</head>
+<body>
+<main>
+  <div class="block">
+    <svg class="mark" viewBox="0 0 96 48" role="img" aria-label="New Mountain Wind logo: two mountain peaks with a wind line">
+      <path d="M16 44 L36 10 L46 26 L56 4 L76 44 Z" fill="#4B5563"/>
+      <path class="wind" style="--len:70" d="M26 30 H95" stroke-width="3"/>
+      <path d="M33 37 H46" stroke="#fff" stroke-width="1.6"/>
+      <path class="wind" style="--len:20" d="M70.5 37 H90" stroke-width="1.6"/>
+    </svg>
+    <h1><span>New Mountain</span><span>Wind <small>Ltd</small></span></h1>
+    <p>A privately held company with interests in land, property and long-term investment.</p>
+  </div>
+</main>
+<footer>New Mountain Wind Ltd · Registered in Northern Ireland No. NI621744 · Registered office: 21 Lisleen Road East, Belfast BT5 7TG</footer>
+</body>
+</html>
